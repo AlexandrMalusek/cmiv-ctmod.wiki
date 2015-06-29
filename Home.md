@@ -4,7 +4,7 @@ The cmiv-ctmod toolkit is a C++ class library based on the CERN’s application 
 
 **Methods:** Photons with a given angle-energy distribution are emitted from the x-ray tube approximated by a point source, transported through a phantom, and their contribution to the energy imparted per unit surface area of each detector element is scored. Alternatively, the scored quantity may be the fluence, energy fluence, plane fluence, plane energy fluence, or air kerma in the center of each detector element. Phantoms are constructed from homogeneous solids or voxel arrays via overlapping. Implemented photon interactions (photoelectric effect, coherent scattering, and incoherent scattering) are restricted to the energy range from 10 to 200 keV. Variance reduction techniques include the collision density estimator and survival biasing combined with the Russian roulette.
 
-**Status:** Initial import to Google Code. The code is unusable at this stage.
+**Status:** Work in progress.
 
 **Documentation:**
   * [User Guide](https://docs.google.com/document/d/1VOVA_s7RSAy7dxFca0yXNOhSM1obJ1-xx5BcIloM8Gk/edit)
